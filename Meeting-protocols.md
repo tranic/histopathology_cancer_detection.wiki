@@ -1,5 +1,5 @@
 # **25.06.20 (Call Jana)**
-## * Nächste Schritte:
+## Nächste Schritte:
 * Exploratory-Data Analysis als nächsten Schritt: wie viele klassen, verteilung der Klassenhäufigkeiten im datensatz
 * Data Loading, Wie man das Modell füttert
 * wie sehen bilder aus -> Plots
