@@ -5,4 +5,6 @@
 * plot: learning over epochs (Loss, accuracy)
 * plot: roc curve
 * Medizinischer Teil: Orientierung an DL Papers Introduction/Discussion
+* Abgabe am Ende via Colab
+* Doku: Vorgehen, wo sinnvoll, mit wissenschaftlicher Literatur begründen / einordnen
 
