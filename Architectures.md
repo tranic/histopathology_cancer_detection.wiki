@@ -1,0 +1,6 @@
+- Dense Net (from Jana) densenet121, densent169, desnet201
+- ResNet (from Jana) resnet101, resnet152
+- Inceptionv3
+- Seresnet18, Seresnet34, Seresnet101
+- Seresnext50, seresnext101
+- VGG16
