@@ -5,7 +5,7 @@
 - Seresnext50, seresnext101
 - VGG16
 
-List of all Kaggle Architectures with Performance that received more than one upvote
+List of all Kaggle Architectures with Performance that received more than one upvote (sorted by descending public score)
 | Architecture                                                          | Private Score | Public Score | Link                                                                                |
 |-----------------------------------------------------------------------|---------------|--------------|-------------------------------------------------------------------------------------|
 | CNN                                                                   | 0.9596        | 0.9754       | https://www.kaggle.com/vanshjatana/blending-power-0-9754                            |
