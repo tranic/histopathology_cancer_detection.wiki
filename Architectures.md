@@ -5,6 +5,8 @@
 - Seresnext50, seresnext101
 - VGG16
 
+some architecture cheat sheet for overview: https://docs.google.com/document/d/1iWhJiMT9pgWqYA_3-iRyvQ1DwlhV3hGdR-pinZiiHfk/edit
+
 Systematic listing of all Kaggle architectures with performance that received equals or more than one upvote (sorted by descending public score)
 | Architecture                                                          | Private Score | Public Score | Link                                                                                |
 |-----------------------------------------------------------------------|---------------|--------------|-------------------------------------------------------------------------------------|
