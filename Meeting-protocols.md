@@ -1,3 +1,10 @@
+# **02.07.20 (Call Jana)**
+* Staining Normalization, Comparison mit/ohne, Empfehlung aussprechen
+* Plot/Tabelle Explanatory Analysis (Class Distribution)
+* Zum nächsten Mal konkrete Architekturen ausprobieren und erste Evaluation Plots
+
+
+
 # **25.06.20 (Call Jana)**
 ## Nächste Schritte:
 * Exploratory-Data Analysis als nächsten Schritt: wie viele klassen, verteilung der Klassenhäufigkeiten im datensatz
