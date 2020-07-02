@@ -24,3 +24,9 @@
 * Doku: Medizinischen Kontext geben (welcher Krebs ist das)
 * Abgabe: hinterfragen/diskussion der Ergebnisse, unterlegen mit Literatur
 
+# **02.07.20 (Call Jana)**
+## Nächste Schritte:
+* Plot - Exploratory-Data Analysis Verteilung der Klassenhäufigkeiten im datensatz
+* Architekturen ausprobieren und Ergebnisse visualisieren
+
+
