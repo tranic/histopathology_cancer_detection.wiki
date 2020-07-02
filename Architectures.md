@@ -1,7 +1,7 @@
 Potential Candidates:
 CNN, DenseNet, NasNet, ResNet, VGG, Inceptionv3, SEResNet, SEResNeXt
 
-Paper Research
+Paper Research:
 - Dense Net (from Jana) densenet121, densent169, desnet201
 - ResNet (from Jana) resnet101, resnet152, Resnet34
 - Inceptionv3
