@@ -2,6 +2,7 @@
 * Staining Normalization, Comparison mit/ohne, Empfehlung aussprechen
 * Plot/Tabelle Exploratory Analysis (Class Distribution)
 * Zum nächsten Mal konkrete Architekturen ausprobieren und erste Evaluation Plots
+* Color Augmentation betrachten (was machen andere Paper)
 
 
 
