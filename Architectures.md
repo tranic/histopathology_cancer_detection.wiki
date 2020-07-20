@@ -1,6 +1,12 @@
 Potential Candidates:
 CNN, DenseNet, NasNet, ResNet, VGG, Inceptionv3, SEResNet, SEResNeXt
 
+Parameters to evaluate:
+- amount of input data (small size vs. full size. Which nets perform also good on small sizes?)
+- conventional hyperparameters (lr, optimizer, lr_scheduler, epochs, ...)
+- variations (resnet18 vs 34)
+- pretrained vs. not-pretrained
+
 Paper Research:
 - Dense Net (from Jana) densenet121, densent169, desnet201
 - ResNet (from Jana) resnet101, resnet152, Resnet34
