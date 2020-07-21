@@ -6,6 +6,7 @@ Parameters to evaluate:
 - conventional hyperparameters (lr, optimizer, lr_scheduler, epochs, ...)
 - variations (resnet18 vs 34)
 - pretrained vs. not-pretrained
+- begründung welcher optimizer / lr scheduler + jeweilige policy
 
 Paper Research:
 - Dense Net (from Jana) densenet121, densent169, desnet201
