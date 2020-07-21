@@ -7,6 +7,8 @@ Parameters to evaluate:
 - variations (resnet18 vs 34)
 - pretrained vs. not-pretrained
 - begründung welcher optimizer / lr scheduler + jeweilige policy
+- Tiefe/Variation der Architekturen
+- Initialisierung der Layer
 
 Paper Research:
 - Dense Net (from Jana) densenet121, densent169, desnet201
