@@ -23,7 +23,7 @@
     - Are there papers out there that solve similar problems
     - What nets do above use?
 
-Approach 
+# Approach 
 - Theory Focus: Hier leiten wir ein, warum wir das in der Implementation gemacht haben
 - Experiment Setup (Systematischer Versuchsaufbau)
     - Preprocessing and Data Foundation
