@@ -1,3 +1,0 @@
-- Müssen wir die Line-Numbers im Paper drin lassen?
-- Anonymisierung der Autoren?
-- Wie wird mit H&E staining umgegangen? Reduktion der Channels möglich? Color-Channel Separation?
